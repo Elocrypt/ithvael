@@ -1,0 +1,25 @@
+#HAProxyCompat configuration
+[general]
+	#Master switch. When true, HAProxyCompat reads HAProxy PROXY protocol headers
+	#(v1 and v2) from incoming TCP connections and replaces the proxy address with
+	#the real client IP. Set to false to disable all handler injection.
+	enabled = true
+	#When true, every connection must present a valid PROXY header from a trusted
+	#proxy; connections without one are kicked with kick_message and shown as
+	#incompatible in the server list. Use this when the Minecraft port is only
+	#reachable through your reverse proxy.
+	#When false, connections without a PROXY header are allowed through as normal
+	#direct connections (lets you mix proxied and direct traffic on one port).
+	require_proxy_protocol = false
+	#IP addresses / CIDR ranges allowed to send PROXY protocol headers. A PROXY header
+	#from any other peer is never trusted (prevents IP spoofing and ban evasion when the
+	#port is directly reachable). Add your reverse proxy's address, e.g. "10.0.0.5/32".
+	#Both IPv4 and IPv6 are supported; a bare IP means a single host. An empty list
+	#trusts nobody (all PROXY headers rejected).
+	trusted_proxies = ["127.0.0.0/8", "::1/128"]
+	#Log a line for each connection decision (proxied / direct / rejected). Useful for
+	#diagnosing reverse-proxy configuration, but noisy on busy servers.
+	log_connections = false
+	#Message shown to clients that connect directly when require_proxy_protocol is true.
+	#They will see this in the disconnect screen instead of hanging until timeout.
+	kick_message = "This server requires a proxy connection."

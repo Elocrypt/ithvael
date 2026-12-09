@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/haproxycompat-common.toml"
+hash = "124c3387c17646d4bc59c37b2f7c65a7f0e6f33e456d75af2bbb4fb8825ea8d8"
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
