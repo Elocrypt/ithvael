@@ -1,0 +1,13 @@
+name = "HAProxyCompat"
+filename = "haproxycompat-1.1.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/qepfBTp0/versions/xTrzirZC/haproxycompat-1.1.0.jar"
+hash-format = "sha512"
+hash = "0fa75ec1288c2a242dad6a472b10850495524af59d41d673393f45d13e3880f32130a73cd13b1fb62dc878ca928498699ad4805ac4578897d31174576a0c192e"
+
+[update]
+[update.modrinth]
+mod-id = "qepfBTp0"
+version = "xTrzirZC"
