@@ -1,0 +1,4 @@
+# Keep line endings fixed so packwiz file hashes don't break between Windows and Linux
+* text=auto eol=lf
+*.jar binary
+*.png binary

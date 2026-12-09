@@ -1,0 +1,13 @@
+name = "Ithvael"
+author = "Elocrypt"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c36ec577c0a2dbf44539a9f833e31c75c51d2b3f7b3bc80b22f44bb4b6ec95cb"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
