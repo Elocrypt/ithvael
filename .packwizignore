@@ -1,7 +1,7 @@
 # Repo files that are not part of the pack
 README.md
-setup.sh
-setup.ps1
+*.sh
+*.ps1
 .gitattributes
 .gitignore
 LICENSE
