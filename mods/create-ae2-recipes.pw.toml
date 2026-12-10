@@ -1,0 +1,13 @@
+name = "Create: AE2 recipes"
+filename = "create_ae2recipes-0.2.1+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "28fcb8df2efcf5878755331ad3c0c74e3b709fd5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8940369
+project-id = 1288443

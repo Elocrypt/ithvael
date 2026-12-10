@@ -1,0 +1,13 @@
+name = "Mekanism x Better Combat compat"
+filename = "mekanism_better_combat-build1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "42a856e1660f0b11c361e574ea5237f074658d21"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8773691
+project-id = 1675634
