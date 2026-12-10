@@ -26,7 +26,8 @@ Add-Mr diet                            # food variety gives buffs: ties farming 
 Add-Mr expanded-delight
 Add-Mr ends-delight
 Add-Mr cooking-for-blockheads
-Add-Mr aquaculture
+Add-Mr tide                            # fishing overhaul: ~100 fish, minigame, bait, journal
+Add-Mr hybrid-aquatic                  # ocean, river and sea-cave life
 
 # ---- Building ----
 Add-Mr chipped
