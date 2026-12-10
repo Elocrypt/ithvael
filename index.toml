@@ -5,6 +5,10 @@ file = "config/haproxycompat-common.toml"
 hash = "928c1306d94b4d34a9cdcc4a4425950b46a738c9e345fc21f86cb12ce949fd9e"
 
 [[files]]
+file = "config/wover/client.json"
+hash = "91f7b0b10f96f0edcb6180412dd0040508cf211207e982e14cfba0dea6c75f8b"
+
+[[files]]
 file = "mods/ad-astra-planets.pw.toml"
 hash = "1b48355860f6a55688e0bd60293d79a7d60f32f704f2548f01a391a74d29a773"
 metafile = true
