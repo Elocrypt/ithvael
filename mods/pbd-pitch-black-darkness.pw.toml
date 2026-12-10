@@ -1,0 +1,13 @@
+name = "PBD - Pitch Black Darkness"
+filename = "PitchBlackDarkness-NeoForge-1.21.1-1.5.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "6a671459254ac307786ba892bc244562f97bab60"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8465775
+project-id = 1614397

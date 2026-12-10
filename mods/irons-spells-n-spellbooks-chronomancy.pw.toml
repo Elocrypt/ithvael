@@ -1,0 +1,13 @@
+name = "Iron's Spells 'n Spellbooks:Chronomancy"
+filename = "chronomancy-1.0.7.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0b857954a0293c1804a58f5868a3beb502049b93"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10069265
+project-id = 1726665

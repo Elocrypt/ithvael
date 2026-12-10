@@ -1,0 +1,13 @@
+name = "Destructive Moon"
+filename = "destructive_moon-1.1.6-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "344659a9294eb1bc9eb8e8cb361292a5ba137ea8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7939675
+project-id = 1400952

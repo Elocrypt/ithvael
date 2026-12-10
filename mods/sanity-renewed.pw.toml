@@ -1,0 +1,13 @@
+name = "Sanity: Renewed"
+filename = "SanityRenewed-21.1.4-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cf6bd8be442d563cc367cbee4502b194b592a015"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9719338
+project-id = 1547994

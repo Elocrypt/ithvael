@@ -1,0 +1,13 @@
+name = "More RPG Library"
+filename = "mrpg-lib-neoforge-2.8.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2b54a029df1a7f4a20e4e66c5e7e115761ff93e6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9780265
+project-id = 923030

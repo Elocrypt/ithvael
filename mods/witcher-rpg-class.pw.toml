@@ -1,0 +1,13 @@
+name = "Witcher (RPG Series Plus)"
+filename = "witcher-class-mod-neoforge-3.2.2-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "909ba8c76036638d4a00f60c89d9ee24b043ee94"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10031472
+project-id = 992290
