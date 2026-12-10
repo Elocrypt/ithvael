@@ -1,13 +1,15 @@
-name = "Ad Astra: Planets"
+name = "ad-astra-planets"
 filename = "adastraplanets-1.21.1-1.0.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "2f39b31504747ea42e37120ce6d648b04cf32006"
-mode = "metadata:curseforge"
+url = "https://github.com/duduslugee/ad-astra-planets/releases/download/v1.0.1/adastraplanets-1.21.1-1.0.1.jar"
+hash-format = "sha256"
+hash = "10a0064c49257765323394f2b7ced8a517059962972fa7f47f2467878d91e3ca"
 
 [update]
-[update.curseforge]
-file-id = 9581943
-project-id = 1765411
+[update.github]
+branch = "main"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "duduslugee/ad-astra-planets"
+tag = "v1.0.1"
