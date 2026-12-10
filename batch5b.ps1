@@ -38,6 +38,9 @@ Add-Mr ars-creo                 # Ars <-> Create
 # ---- RPG gear ----
 Add-Mr jewelry                  # RPG Series rings and necklaces
 
+# ---- Tree felling ----
+Add-Mr fallingtree              # whole-tree chopping; tune durability cost and size limit in its config
+
 # ---- Travel and exploration ----
 Add-Mr waystones
 Add-Mr explorers-compass
