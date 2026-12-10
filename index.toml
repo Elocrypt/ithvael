@@ -979,6 +979,16 @@ hash = "f4e01222594116f7ebe3bd3908ae066550172eafb9a1ef383b277be569c38e45"
 metafile = true
 
 [[files]]
+file = "mods/neomantle.pw.toml"
+hash = "37f4c6e163e03cfb62b4cf783f308484bddbbf57a41401b9097b0676b05fea42"
+metafile = true
+
+[[files]]
+file = "mods/neotinkers.pw.toml"
+hash = "acba46ee892abcad57438a893b50c8e1c6812f5e4c59a2ae184925774258b645"
+metafile = true
+
+[[files]]
 file = "mods/neruina.pw.toml"
 hash = "2dec6835297e950b5df86d8a879e97e279b5698d14c599c5a2a192918312c5c8"
 metafile = true
