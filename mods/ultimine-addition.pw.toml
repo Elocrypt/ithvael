@@ -1,0 +1,13 @@
+name = "FTB Ultimine Addition (Forge/NeoForge/Fabric)"
+filename = "ultimine_addition-neoforge-8.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9a6f4f196e181140f788b7a55de06852bf0ab5b4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9655219
+project-id = 733166
