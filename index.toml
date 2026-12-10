@@ -390,7 +390,7 @@ metafile = true
 
 [[files]]
 file = "mods/destructive-moon.pw.toml"
-hash = "9c3c01a0b0d04e0449f867a84160fb1dfdcf4a5fecd014ab177e9789ac169f8f"
+hash = "8345d7cb6b75294bcf91e8a45b1ae30ee1cbfe39b73bc4f4bba8f76ae3ecf929"
 metafile = true
 
 [[files]]

@@ -3,11 +3,11 @@ filename = "destructive_moon-1.1.6-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "344659a9294eb1bc9eb8e8cb361292a5ba137ea8"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/xacM17hx/versions/yGzKep1L/destructive_moon-1.1.6-1.21.1.jar"
+hash-format = "sha512"
+hash = "29b775e583ae98dc51ded3885cac09226e37ac536fcaf8258685c3f3393ddb90e99c8e97b303d9e44e37b7e7eac387f693d436dc2e5100a7886c8504f4a6cd54"
 
 [update]
-[update.curseforge]
-file-id = 7939675
-project-id = 1400952
+[update.modrinth]
+mod-id = "xacM17hx"
+version = "yGzKep1L"

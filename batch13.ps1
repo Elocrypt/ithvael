@@ -56,6 +56,18 @@ Add-CfSearch "Jade Addons"                          # expect: Jade Addons (Neo/F
 Add-CfSearch "Sophisticated Backpacks Jade Compatibility"   # expect: Sophisticated Backpacks / Jade | Compatibility
 Add-CfSearch "AE2 Jade Tooltip Fix"                 # expect: AE2 Jade Tooltip Fix
 
+# ---- Loot Integrations add-ons (better loot in modded structures; server-side) ----
+Add-CfSearch "Loot Integrations: Integrated Dungeons, Villages & Strongholds & Cataclysm"
+Add-CfSearch "Loot Integrations: L_Ender's Cataclysm"
+Add-CfSearch "Loot Integrations: When Dungeons Arise & Co"
+Add-CfSearch "Loot Integrations: Dungeons and Taverns"
+Add-CfSearch "Yung Structures Addon for Loot Integrations"
+Add-CfSearch "Loot Integrations: Moog's Voyager, Soaring, End & Nether Structures"
+Add-CfSearch "Loot Integrations: Towns and Towers"
+Add-CfSearch "Loot Integrations: Structory & Towers"
+Add-CfSearch "Loot Integrations: Born in Chaos"
+Add-CfSearch "Twilight Lootr"                       # expect: Twilight Lootr - Twilight Forest & Lootr Integration (Noobanidus)
+
 packwiz refresh
 
 # ---- Report ----
