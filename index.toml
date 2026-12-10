@@ -1214,11 +1214,6 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
-file = "mods/spell-engine-x-open-parties-and-claims.pw.toml"
-hash = "e1ebe848ce6f24162ea0a548ec8ed614621e365accbd4f588267abd8f2ba1a9a"
-metafile = true
-
-[[files]]
 file = "mods/spell-engine.pw.toml"
 hash = "a65e897094749b4d09013108abeef19a636a345cfcdd2918d11942bd8751cec5"
 metafile = true
