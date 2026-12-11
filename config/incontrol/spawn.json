@@ -1,0 +1,14 @@
+[
+  {
+    "mob": "friendsandfoes:glare",
+    "spawntype": "natural",
+    "mincount": { "amount": 3, "perplayer": true },
+    "result": "deny"
+  },
+  {
+    "mob": ["vampirism:vampire", "vampirism:advanced_vampire"],
+    "spawntype": "natural",
+    "mincount": { "amount": 10, "perplayer": true, "mob": ["vampirism:vampire", "vampirism:advanced_vampire"] },
+    "result": "deny"
+  }
+]
