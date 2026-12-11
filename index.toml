@@ -274,7 +274,7 @@ hash = "09e05795d6fffe0628320a835a189c4a98ea96f2888c373675a9daedcd8e98f4"
 
 [[files]]
 file = "kubejs/server_scripts/vampire_sanity.js"
-hash = "ed3646bc224a8d8a6f78af8a53b3edbbb594a551450af3f77d308d3ee5d41713"
+hash = "23fa5dd17411827447e43927347450f78398ca86c77e4a547e9e71a7ecb54cee"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
