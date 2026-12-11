@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/crash_assistant/config.toml"
+hash = "167395133055f3f2803070042c5e69edd8063a42b82ae87bbff2dbb9c8004b0b"
+
+[[files]]
 file = "config/graveyard/graveyard.json5"
 hash = "38ea3eb3d695a1950f1520d06e8980d5668048e77b6449cca1bff0b845e438c9"
 
@@ -13,8 +17,20 @@ file = "config/incontrol/spawn.json"
 hash = "186b94c1c55b7aadd8de60611afb5c8224ea60ef73b30cc6686e126fc9bad123"
 
 [[files]]
+file = "config/sanity_renewed/default.toml"
+hash = "770efa1d504a4629bce866561510d19b9479f808c4583fa70b5a71cccbf8ea70"
+
+[[files]]
+file = "config/vampirism-balance.toml"
+hash = "e09c2e00931c8a1ad73391c3dad7f7b3173005c7b49f1b647d4bfd75ac85f5ed"
+
+[[files]]
 file = "config/wover/client.json"
 hash = "91f7b0b10f96f0edcb6180412dd0040508cf211207e982e14cfba0dea6c75f8b"
+
+[[files]]
+file = "kubejs/client_scripts/hide_ec2_announcement.js"
+hash = "5373f6f979c7d688666e60846ac61ccfa4838fe708e2af94edf132a8eba02241"
 
 [[files]]
 file = "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/baby_skeleton_biome_modifier.json"
@@ -255,6 +271,10 @@ hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
 [[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/war_pick.json"
 hash = "09e05795d6fffe0628320a835a189c4a98ea96f2888c373675a9daedcd8e98f4"
+
+[[files]]
+file = "kubejs/server_scripts/vampire_sanity.js"
+hash = "ed3646bc224a8d8a6f78af8a53b3edbbb594a551450af3f77d308d3ee5d41713"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
